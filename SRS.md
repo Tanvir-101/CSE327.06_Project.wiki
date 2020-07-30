@@ -4,7 +4,7 @@
 
 ### Functional Requirements:
 1. Sign in:
-As a User
+As a User> 
 I want to sign into a Library Management System
 So that, I can create an account in the Library Management System.
 Confirmation/Acceptance:
