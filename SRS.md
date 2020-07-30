@@ -7,15 +7,15 @@ With the increase in the number of readers, better management of libraries syste
 The purpose of the project is to maintain the details of books and library members of different libraries. The main purpose of this project is to maintain an easy circulation system between clients and the libraries, to issue books using single library member id number, also to search and borrow any book from different available libraries and to maintain details about the user (fine, address, phone number). Moreover, the user can check all these features from their home.
 
 1.2 **Intended Audience** <br>
-The intended audiences for this document are:
-•The team members of Innovative library Solutions. This document will be reviewed frequently by the above audiences to check if the different phases of the project are being completed by meeting the given requirements. If there are any changes in the requirements in the course of the project they must be included in this document by making the necessary changes.
+The intended audiences for this document are:<br>
+* The team members of Innovative library Solutions. This document will be reviewed frequently by the above audiences to check if the different phases of the project are being completed by meeting the given requirements. If there are any changes in the requirements in the course of the project they must be included in this document by making the necessary changes.
 
 1.3 **Intended Use** <br>
-The intended audience consists of
-•Software Project Managers
-•Software Engineers
-•Software Developers
-•Library Organizer
+The intended audience consists of<br>
+* Software Project Managers
+* Software Engineers
+* Software Developers
+* Library Organizer
 
 
 1.4 **Product Scope** <br>
@@ -45,7 +45,7 @@ There is no market risk because this is a university library management system. 
  <br> <br> <br>
 
 # **_SRS Chapter 2_**
-_**## Overall Description **_
+## **_Overall Description_**
 Product Perspective: <br>
 The implementation of Library Management starts with entering and updating master records like book details, library information. Any further transaction like book issue, book return will automatically update the current books. The proposed Library Management System will take care of the current book detail at any point in time. The book issue, book return will update the current book details automatically so that the user will get the updated current book details. <br>
 Product function: The main purpose of this project is to reduce the manual work. This software is capable of managing Book Issues, Returns, and Calculating/Managing Fine. Generating various Reports for Record-Keeping according to end-user requirements. <br>
@@ -57,10 +57,62 @@ This System will provide search functionality to facilitate the search for resou
 * administration module: The following are the submodule in the administration module.  <br>
 * Register user  <br>
 * entry book details <br>
-* Book issue  <br>
+* Book issue  
 There are various kinds of users for the product. Usually, web products are visited by various users for different reasons. <br>
 * students who will be using the above features by accessing the Library online.
 * A librarian who will be acting as the controller and he will have all the privileges of an administrator.
+
+2.2 **User Needs:** <br>
+The software provides a good graphical interface for the user any administrator can operate on the system, performing the required task such as create, update, viewing the details of the book.<br>
+* Allows users to view quick reports like Book Issues/Returned etc in between a particular time.
+* Stock verification and search facility based on different criteria.
+
+The user of this product needs not be a computer expert. Even an active user can also operate the system. The user interfaces are to be made so simple that anybody can be comfortable in working with the system in just a few minutes. The basic things which are required in a user are:<br>
+* Users should know what the computer is.
+* User should understand English
+* User must know which key (button or keyboard) does what
+* User must have experience in library management.
+
+PROBLEM STATEMENT:<br>
+The problem occurred before having computerized system includes:<br>
+
+**File lost**<br>
+When a computerized system is not implemented file is always lost because of the human environment. Some times due to some human error there may be a loss of records.<br>
+
+**File damaged** <br>
+When a computerized system is not their file is always lost due to some accident like spilling of water by some member on file accidentally. Besides some natural disasters like floods or fires may also damage the files.<br>
+
+**Difficult to search record** <br>
+When there is no computerized system there is always a difficulty in searching of records if the records are large in number.<br>
+
+**Space consuming** <br>
+After the number of records becomes large the space for physical storage of file and records also increases if no computerized system is implemented.<br>
+
+**Cost consuming** <br>
+As there is no computerized system to add each recording paper will be needed which will increase the cost for the management of the library.<br>
+
+2.3 **Operating Environment:** <br>
+The product will be operating in the windows environment. Also, it will be compatible with the IE 6.0. Most of the features will be compatible with the Mozilla firefox & Opera 7.0 or higher version. The only requirement to use this online product would be an internet connection.<br>
+
+Books and student maintenance modules are also included in this system which would keep track of the students using the library and also a detailed description of the books a library contains. With this computerized system, there will be no loss of book record or member record which generally happens when a non-computerized system is used.<br>
+
+2.4 **Constraints:**<br>
+* The system database used should be an open-source technology.
+* The system should be implemented in Java Technology.
+* The downtime of the system should be less than 10 min.
+* RAM usages should not exceed 1024MB.
+* This system software size should not exceed 1GB.
+
+2.5 **Assumptions:** <br>
+It is assumed that the optimum internet connectivity speed
+will be more than 512 Kbps. If the bandwidth is less than
+this then the transaction completion will take more time to
+processed and be complete. <br>
+
+The product is designed for both the Users and Library
+Admin. It will be a helpful product in a very effective way as it
+will reduce the tiresome workload from both Users and
+Library Admin. <br>
 
  <br> <br> <br>
 # **_SRS Chapter 3_**
