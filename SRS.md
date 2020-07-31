@@ -51,7 +51,7 @@ The implementation of Library Management starts with entering and updating maste
 Product function: The main purpose of this project is to reduce the manual work. This software is capable of managing Book Issues, Returns, and Calculating/Managing Fine. Generating various Reports for Record-Keeping according to end-user requirements. <br>
 This System will provide search functionality to facilitate the search for resources. This search will be based on various categories viz. book name or the ISBN. Also, an Advanced Search feature is provided in order to search for various categories simultaneously.
 
-2.1 **User characteristics:** <br>
+2.1 **User Classes and Characteristics:** <br>
 * User module: In the user module, the user will check the availability of the books.  <br>
 * Book return  <br>
 * administration module: The following are the submodule in the administration module.  <br>
