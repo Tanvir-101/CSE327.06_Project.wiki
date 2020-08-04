@@ -1,7 +1,6 @@
 <h2><b><i><u>Team Details</b></i></u></h2>
 
-
-<table style="border:1px solid black;margin-left:auto;margin-right:auto;">
+<table>
   <tr>
     <th>Name</th>
     <th> Id </th> 
@@ -10,7 +9,7 @@
   <tr>
     <td>Imam Hossain Tanvir</td>
     <td>172 2361 642</td>
-    <td><a href="imam.tanvir@northsouth.edu">imam.tanvir@northsouth.edu</a></td>
+    <td>imam.tanvir@northsouth.edu</a></td>
   </tr>
   <tr>
     <td>Md. Sumon Ahmed</td>
