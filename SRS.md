@@ -128,7 +128,7 @@ Library Admin. <br>
    * Users also need to confirm the password.
    * If the password is wrong, a message will appear with “Miss Match Password”.
 
-2. **Login:**
+2. **Login:** <br>
 **As a** User <br>
 **I want to** log into a Library Management System <br>
 **So that,** I can Access the system to borrow/add/return books from the system.  <br>
@@ -177,7 +177,7 @@ Library Admin. <br>
 **As a** User <br>
 **I want to** check the book list to check the availability  <br>
 **So that,** I can know the books I can borrow and also those I can’t. <br>
-**Confirmation/Acceptance: **
+**Confirmation/Acceptance:**
    * Book list function will show all the books with information on a list.
    * The book information will contain book subject, title, author name, copyright of the book, edition number, total pages, ISBN code number, number of copies, the name of the library.
 
