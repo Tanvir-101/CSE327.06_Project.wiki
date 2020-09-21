@@ -13,6 +13,9 @@ End Time: 9:30 pm. <br>
 •	We need to make a  Database schema.
 
 ### Actions:
+1. One or two members will work on use case diagram.<br>
+2. One or two members will work on use case scenario<br>
+3. One or two members will do Database schema.
 
 <table>
   <tr>
@@ -31,7 +34,7 @@ End Time: 9:30 pm. <br>
     <td align="center">17-08-2020</td>
   </tr>
 <tr>
-    <td align="center">Action-2</td>
+    <td align="center">Action-3</td>
     <td align="center">TR,SN</td>
     <td align="center">23-08-2020</td>
 </table>
