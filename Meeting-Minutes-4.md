@@ -23,7 +23,7 @@ End Time: 9:30 pm. <br>
   </tr>
   <tr>
     <td align="center">Action-1</td>
-    <td align="center">,TR,SNJH,RT</td>
+    <td align="center">,TR,SN,JH,RT</td>
     <td align="center">20-09-2020</td>
   </tr>
   <tr>
